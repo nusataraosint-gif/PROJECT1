@@ -36,6 +36,13 @@ return new class extends Migration
     $table->string('kabupaten')->nullable();
     $table->string('provinsi')->nullable();
 
+    // INDEXES FOR PERFORMANCE
+    $table->index('nomor_akta');
+    $table->index('nik_suami');
+    $table->index('nik_istri');
+    $table->index('tanggal_pernikahan');
+    $table->index('updated_at');
+
     $table->timestamps(); });
 
     }
