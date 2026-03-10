@@ -22,6 +22,9 @@ class KartuKeluarga extends Model
         'kecamatan',
         'kota_kabupaten',
         'provinsi',
-        
+    ];
+
+    protected $casts = [
+        'kode_pos' => 'integer',
     ];
 }

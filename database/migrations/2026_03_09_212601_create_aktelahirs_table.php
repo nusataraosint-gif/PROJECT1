@@ -54,6 +54,13 @@ return new class extends Migration
             $table->string('provinsi')->nullable();
             $table->string('kode_pos',10)->nullable();
 
+            // INDEXES FOR PERFORMANCE
+            $table->index('nomor_akta');
+            $table->index('tanggal_lahir');
+            $table->index('nik_ibu');
+            $table->index('nik_ayah');
+            $table->index('updated_at');
+
             $table->timestamps();
         });
     }
